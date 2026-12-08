@@ -1,0 +1,33 @@
+:root {
+  /* Palette — Dark Editorial */
+  --bg-primary: #0e0e11;
+  --bg-elevated: #16161b;
+  --bg-subtle: #1d1d24;
+  --border-subtle: rgba(243, 242, 247, 0.1);
+  --border-accent: rgba(196, 181, 253, 0.35);
+
+  /* Typography */
+  --text-primary: #f3f2f7;
+  --text-secondary: #a19fae;
+  --text-muted: #6e6c7a;
+
+  /* Accent */
+  --accent-lavender: #c4b5fd;
+  --accent-lavender-soft: rgba(196, 181, 253, 0.12);
+
+  /* Typefaces */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1120px;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --transition-fast: 180ms ease;
+}
