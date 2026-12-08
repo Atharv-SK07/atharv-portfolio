@@ -45,11 +45,13 @@ export function Hero() {
               </div>
               <div className="hero__panel-row">
                 <dt>Sections</dt>
-                <dd>
+                <dd className="hero__panel-sections">
                   <a href="#projects" className="hero__panel-link">
                     03 Projects
                   </a>
-                  {' · '}
+                  <span className="hero__panel-sep" aria-hidden="true">
+                    ·
+                  </span>
                   <a href="#achievements" className="hero__panel-link">
                     03 Achievements
                   </a>

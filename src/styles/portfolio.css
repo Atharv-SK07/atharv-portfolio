@@ -172,9 +172,9 @@
 
 .hero__eyebrow {
   display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.65rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   letter-spacing: 0.04em;
@@ -186,6 +186,7 @@
 }
 
 .hero__dot {
+  display: none;
   color: var(--text-muted);
 }
 
@@ -268,8 +269,20 @@
   color: var(--text-primary);
 }
 
+.hero__panel-sections {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.hero__panel-sep {
+  color: var(--text-muted);
+}
+
 .hero__panel-link {
   color: var(--text-secondary);
+  white-space: nowrap;
   transition: color var(--transition-fast);
 }
 
@@ -482,7 +495,7 @@
 .project-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 1.5rem;
   padding: 1.75rem;
   background-color: var(--bg-elevated);
@@ -728,6 +741,19 @@
 }
 
 /* Responsive Breakpoints */
+@media (min-width: 520px) {
+  .hero__eyebrow {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.65rem;
+  }
+
+  .hero__dot {
+    display: inline;
+  }
+}
+
 @media (min-width: 768px) {
   .navbar__nav {
     display: block;
@@ -763,7 +789,7 @@
   }
 
   .projects__grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .timeline-item__body {
@@ -777,6 +803,12 @@
     grid-template-columns: 1.15fr 0.85fr;
     align-items: start;
     gap: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .projects__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
