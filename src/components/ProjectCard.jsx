@@ -11,8 +11,10 @@ export function ProjectCard({ index, title, description }) {
           aria-hidden="true"
         />
       </div>
-      <h3 className="project-card__title">{title}</h3>
-      <p className="project-card__description">{description}</p>
+      <div className="project-card__content">
+        <h3 className="project-card__title">{title}</h3>
+        <p className="project-card__description">{description}</p>
+      </div>
     </article>
   );
 }

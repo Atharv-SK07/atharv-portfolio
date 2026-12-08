@@ -1,18 +1,20 @@
 :root {
   /* Palette — Dark Editorial */
   --bg-primary: #0e0e11;
-  --bg-elevated: #16161b;
-  --bg-subtle: #1d1d24;
-  --border-subtle: rgba(243, 242, 247, 0.1);
-  --border-accent: rgba(196, 181, 253, 0.35);
+  --bg-elevated: #15151a;
+  --bg-elevated-hover: #191920;
+  --bg-subtle: #1d1d25;
+  --border-subtle: rgba(243, 242, 247, 0.12);
+  --border-accent: rgba(196, 181, 253, 0.42);
 
   /* Typography */
   --text-primary: #f3f2f7;
-  --text-secondary: #a19fae;
-  --text-muted: #6e6c7a;
+  --text-secondary: #b4b2c2;
+  --text-muted: #8b8999;
 
   /* Accent */
   --accent-lavender: #c4b5fd;
+  --accent-lavender-hover: #d5cafe;
   --accent-lavender-soft: rgba(196, 181, 253, 0.12);
 
   /* Typefaces */
@@ -26,8 +28,8 @@
   --space-sm: 1rem;
   --space-md: 1.5rem;
   --space-lg: 3rem;
-  --space-xl: 5rem;
+  --space-xl: 4.75rem;
   --radius-sm: 6px;
   --radius-md: 12px;
-  --transition-fast: 180ms ease;
+  --transition-fast: 200ms cubic-bezier(0.22, 1, 0.36, 1);
 }
